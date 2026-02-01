@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "329532414070",
+    "project_id": "us-app-fe3db",
+    "storage_bucket": "us-app-fe3db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:329532414070:android:cb2f204181abb381e36757",
+        "android_client_info": {
+          "package_name": "com.example.us_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbQ_x8ozy8lVWC1cpRwkr75UlIR2jPEaE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
